@@ -5,8 +5,9 @@ An RTL stopwatch designed in SystemVerilog and deployed on FPGA hardware as part
 
 ## What I did
 
-- Designed the stopwatch using finite-state machines and synchronous digital logic.
-- Simulated the design and deployed it onto FPGA hardware.
+- Helped design the stopwatch using finite-state machines and synchronous digital logic, and wrote its SystemVerilog code.
+- Tested the design in simulation and deployed it onto FPGA hardware.
+- Programmed in RISC-V assembly on the SoCET team, which designs and tapes out its own RISC-V microcontroller SoC.
 - Debugged timing and logic issues through waveform analysis.
 
 ## Tools
