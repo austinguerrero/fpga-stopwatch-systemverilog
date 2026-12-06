@@ -1,7 +1,7 @@
 # FPGA Stopwatch System
 **Purdue SoCET Vertically Integrated Projects research · Aug 2024 – May 2025**
 
-An RTL stopwatch designed in SystemVerilog and deployed on FPGA hardware as part of Purdue's Systems-on-Chip Enabled Technologies (SoCET) team.
+An RTL stopwatch designed in SystemVerilog, deployed on FPGA hardware and taped out as part of Purdue's Systems-on-Chip Enabled Technologies (SoCET) team.
 
 ## What I did
 
@@ -9,9 +9,10 @@ An RTL stopwatch designed in SystemVerilog and deployed on FPGA hardware as part
 - Tested the design in simulation and deployed it onto FPGA hardware.
 - Programmed in RISC-V assembly on the SoCET team, which designs and tapes out its own RISC-V microcontroller SoC.
 - Debugged timing and logic issues through waveform analysis.
+- The design was taped out via ChipFoundry, and the fabricated chips were delivered in 2026.
 
 ## Tools
-SystemVerilog, RTL design, FPGA, waveform debugging
+SystemVerilog, RTL design, FPGA, waveform debugging, tape-out
 
 ## Links
 - [Purdue SoCET team on GitHub](https://github.com/Purdue-SoCET)
