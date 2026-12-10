@@ -1,7 +1,7 @@
 # FPGA Stopwatch System
-**Purdue SoCET Vertically Integrated Projects research · Aug 2024 – May 2025**
+**Purdue System-on-Chip Extension Technologies (SoCET) and STARS (Summer Training, Awareness and Readiness for Semiconductors) research · Aug 2024 – May 2025**
 
-An RTL stopwatch designed in SystemVerilog, deployed on FPGA hardware and taped out as part of Purdue's Systems-on-Chip Enabled Technologies (SoCET) team.
+An RTL stopwatch designed in SystemVerilog, deployed on FPGA hardware and taped out as part of Purdue's System-on-Chip Extension Technologies (SoCET) team, through the STARS program.
 
 ## What I did
 
